@@ -86,3 +86,42 @@ FONT_CANDIDATES = [
 ]
 FONT_PATH = next((p for p in FONT_CANDIDATES if os.path.exists(p)), "arial.ttf")
 FALLBACK_FONT_PATH = FONT_PATH
+
+
+# ---------------------------------------------------------------------------
+# Publishing, branding & upload configuration
+# ---------------------------------------------------------------------------
+VIDEO_FILE_PREFIX = "freudian"
+BRAND_NAME = "Sigmund Freud"
+NARRATOR_PERSONA = (
+    "Sigmund Freud's intellectual heir and the lead psychoanalyst for 'The Freudian Depths'. "
+    "Deep, clinical, aristocratic psychoanalytic narration in the contemplative cadence of Freud: "
+    "precise, unsentimental, and alive with the drama of the unconscious."
+)
+ABOUT_TEXT = (
+    "The Freudian Depths is a documentary channel devoted to the hidden architecture of the human mind: "
+    "the Id, the Ego and the Superego, dreams, repression, desire, guilt, and the psychoanalytic tradition "
+    "that changed how we understand ourselves."
+)
+SIGNATURE_QUOTE = "The mind is like an iceberg, it floats with one-seventh of its bulk above water."
+SIGNATURE_AUTHOR = "Sigmund Freud"
+RECOMMENDED_RESOURCES = [
+    "The Ego and the Id (1923)",
+    "The Interpretation of Dreams (1899)",
+    "Civilization and Its Discontents (1930)",
+    "Beyond the Pleasure Principle (1920)",
+    "The Psychopathology of Everyday Life (1901)",
+    "Totem and Taboo (1913)",
+]
+HASHTAGS = "#Freud #Psychoanalysis #UnconsciousMind #Psychology"
+YOUTUBE_TAGS = [
+    "Sigmund Freud", "Freud", "Psychoanalysis", "Psychology", "Unconscious Mind",
+    "Id Ego Superego", "Dream Interpretation", "Defense Mechanisms", "Repression",
+    "Human Desire", "Psychoanalytic Theory", "Deep Psychology", "The Freudian Depths",
+]
+YOUTUBE_CHANNEL_ID = "UCFaKh33OLae6KP2I8bLmpxQ"
+YOUTUBE_PLAYLIST_TITLE = "The Freudian Depths | Full Episodes"
+YOUTUBE_CATEGORY_ID = "27"
+YOUTUBE_UPLOAD_DAYS = list(range(7))  # YouTube receives every generated episode
+ENABLE_KEN_BURNS = True
+THUMBNAIL_CENTER_X = 1355

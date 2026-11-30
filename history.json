@@ -9,18 +9,6 @@
     "thumbnail_file": "thumb_ep1_20261023_205118.jpg",
     "metadata_file": "metadata_ep1_20261023_205118.json",
     "channel": "THE FREUDIAN DEPTHS",
-    "handle": "@TheFreudianDepths"
-  },
-  {
-    "episode": 1,
-    "topic": "The Architecture of the Unconscious: Id, Ego, and Superego",
-    "date": "2026-10-23T21:12:46.871137",
-    "duration_sec": 1090.93,
-    "duration_min": 18.18,
-    "video_file": "freudian_ep1_20261023_205118.mp4",
-    "thumbnail_file": "thumb_ep1_20261023_205118.jpg",
-    "metadata_file": "metadata_ep1_20261023_205118.json",
-    "channel": "THE FREUDIAN DEPTHS",
     "handle": "@TheFreudianDepths",
     "youtube_url": "https://youtu.be/FCJcNcjK5dE"
   },
@@ -37,18 +25,6 @@
     "handle": "@TheFreudianDepths"
   },
   {
-    "episode": 2,
-    "topic": "The Interpretation of Dreams: The Royal Road to the Unconscious",
-    "date": "2026-10-24T17:32:03.619958",
-    "duration_sec": 1090.93,
-    "duration_min": 18.18,
-    "video_file": "freudian_ep2_20261024_170930.mp4",
-    "thumbnail_file": "thumb_ep2_20261024_170930.jpg",
-    "metadata_file": "metadata_ep2_20261024_170930.json",
-    "channel": "THE FREUDIAN DEPTHS",
-    "handle": "@TheFreudianDepths"
-  },
-  {
     "episode": 3,
     "topic": "Defense Mechanisms: The Hidden Masks of the Human Ego",
     "date": "2026-10-25T18:11:52.119166",
@@ -57,30 +33,6 @@
     "video_file": "freudian_ep3_20261025_175002.mp4",
     "thumbnail_file": "thumb_ep3_20261025_175002.jpg",
     "metadata_file": "metadata_ep3_20261025_175002.json",
-    "channel": "THE FREUDIAN DEPTHS",
-    "handle": "@TheFreudianDepths"
-  },
-  {
-    "episode": 3,
-    "topic": "Defense Mechanisms: The Hidden Masks of the Human Ego",
-    "date": "2026-10-25T18:11:52.119166",
-    "duration_sec": 1090.93,
-    "duration_min": 18.18,
-    "video_file": "freudian_ep3_20261025_175002.mp4",
-    "thumbnail_file": "thumb_ep3_20261025_175002.jpg",
-    "metadata_file": "metadata_ep3_20261025_175002.json",
-    "channel": "THE FREUDIAN DEPTHS",
-    "handle": "@TheFreudianDepths"
-  },
-  {
-    "episode": 4,
-    "topic": "Civilization and Its Discontents: The High Price of Human Order",
-    "date": "2026-10-26T20:28:32.950582",
-    "duration_sec": 1090.93,
-    "duration_min": 18.18,
-    "video_file": "freudian_ep4_20261026_201657.mp4",
-    "thumbnail_file": "thumb_ep4_20261026_201657.jpg",
-    "metadata_file": "metadata_ep4_20261026_201657.json",
     "channel": "THE FREUDIAN DEPTHS",
     "handle": "@TheFreudianDepths"
   },
@@ -110,30 +62,6 @@
     "handle": "@TheFreudianDepths"
   },
   {
-    "episode": 5,
-    "topic": "Beyond the Pleasure Principle: Eros and Thanatos (The Death Drive)",
-    "date": "2026-10-27T20:01:18.326884",
-    "duration_sec": 1090.93,
-    "duration_min": 18.18,
-    "video_file": "freudian_ep5_20261027_193847.mp4",
-    "thumbnail_file": "thumb_ep5_20261027_193847.jpg",
-    "metadata_file": "metadata_ep5_20261027_193847.json",
-    "channel": "THE FREUDIAN DEPTHS",
-    "handle": "@TheFreudianDepths"
-  },
-  {
-    "episode": 6,
-    "topic": "The Psychology of Love, Attachment, and the Shadow of the Parent",
-    "date": "2026-10-28T19:36:57.025634",
-    "duration_sec": 1090.93,
-    "duration_min": 18.18,
-    "video_file": "freudian_ep6_20261028_191535.mp4",
-    "thumbnail_file": "thumb_ep6_20261028_191535.jpg",
-    "metadata_file": "metadata_ep6_20261028_191535.json",
-    "channel": "THE FREUDIAN DEPTHS",
-    "handle": "@TheFreudianDepths"
-  },
-  {
     "episode": 6,
     "topic": "The Psychology of Love, Attachment, and the Shadow of the Parent",
     "date": "2026-10-28T19:36:57.025634",
@@ -155,30 +83,6 @@
     "video_file": "freudian_ep7_20261029_192344.mp4",
     "thumbnail_file": "thumb_ep7_20261029_192344.jpg",
     "metadata_file": "metadata_ep7_20261029_192344.json",
-    "channel": "THE FREUDIAN DEPTHS",
-    "handle": "@TheFreudianDepths"
-  },
-  {
-    "episode": 7,
-    "topic": "The Oedipus Complex and the Buried Origins of Guilt",
-    "date": "2026-10-29T19:35:37.482325",
-    "duration_sec": 1090.93,
-    "duration_min": 18.18,
-    "video_file": "freudian_ep7_20261029_192344.mp4",
-    "thumbnail_file": "thumb_ep7_20261029_192344.jpg",
-    "metadata_file": "metadata_ep7_20261029_192344.json",
-    "channel": "THE FREUDIAN DEPTHS",
-    "handle": "@TheFreudianDepths"
-  },
-  {
-    "episode": 8,
-    "topic": "Sublimation: How Madness and Lust Become Art and Genius",
-    "date": "2026-10-30T19:18:40.705423",
-    "duration_sec": 1090.93,
-    "duration_min": 18.18,
-    "video_file": "freudian_ep8_20261030_185714.mp4",
-    "thumbnail_file": "thumb_ep8_20261030_185714.jpg",
-    "metadata_file": "metadata_ep8_20261030_185714.json",
     "channel": "THE FREUDIAN DEPTHS",
     "handle": "@TheFreudianDepths"
   },
@@ -208,18 +112,6 @@
     "handle": "@TheFreudianDepths"
   },
   {
-    "episode": 9,
-    "topic": "The Psychopathology of Everyday Life: Slips of the Tongue and Hidden Truths",
-    "date": "2026-10-31T18:30:14.376309",
-    "duration_sec": 1090.93,
-    "duration_min": 18.18,
-    "video_file": "freudian_ep9_20261031_180729.mp4",
-    "thumbnail_file": "thumb_ep9_20261031_180729.jpg",
-    "metadata_file": "metadata_ep9_20261031_180729.json",
-    "channel": "THE FREUDIAN DEPTHS",
-    "handle": "@TheFreudianDepths"
-  },
-  {
     "episode": 10,
     "topic": "Mourning and Melancholia: The Secret Anatomy of Grief and Depression",
     "dialogue_hash": "cfceedeb26d391df9773fa8ad974ec3c48ca4981d5213fb27a8b912fe0dcb77d",
@@ -229,32 +121,6 @@
     "video_file": "freudian_ep10_20261101_184352.mp4",
     "thumbnail_file": "thumb_ep10_20261101_184352.jpg",
     "metadata_file": "metadata_ep10_20261101_184352.json",
-    "channel": "THE FREUDIAN DEPTHS",
-    "handle": "@TheFreudianDepths"
-  },
-  {
-    "episode": 10,
-    "topic": "Mourning and Melancholia: The Secret Anatomy of Grief and Depression",
-    "dialogue_hash": "cfceedeb26d391df9773fa8ad974ec3c48ca4981d5213fb27a8b912fe0dcb77d",
-    "date": "2026-11-01T19:03:34.639162",
-    "duration_sec": 1004.18,
-    "duration_min": 16.74,
-    "video_file": "freudian_ep10_20261101_184352.mp4",
-    "thumbnail_file": "thumb_ep10_20261101_184352.jpg",
-    "metadata_file": "metadata_ep10_20261101_184352.json",
-    "channel": "THE FREUDIAN DEPTHS",
-    "handle": "@TheFreudianDepths"
-  },
-  {
-    "episode": 11,
-    "topic": "Totem and Taboo: The Primal Origins of Religion and Morality",
-    "dialogue_hash": "6284682068f4f164876f905f44689cbf3b3568ad5f1ecb52a9ee9615e9e7c7c7",
-    "date": "2026-11-02T22:50:34.368195",
-    "duration_sec": 914.44,
-    "duration_min": 15.24,
-    "video_file": "freudian_ep11_20261102_223356.mp4",
-    "thumbnail_file": "thumb_ep11_20261102_223356.jpg",
-    "metadata_file": "metadata_ep11_20261102_223356.json",
     "channel": "THE FREUDIAN DEPTHS",
     "handle": "@TheFreudianDepths"
   },
@@ -282,32 +148,6 @@
     "video_file": "freudian_ep12_20261103_202348.mp4",
     "thumbnail_file": "thumb_ep12_20261103_202348.jpg",
     "metadata_file": "metadata_ep12_20261103_202348.json",
-    "channel": "THE FREUDIAN DEPTHS",
-    "handle": "@TheFreudianDepths"
-  },
-  {
-    "episode": 12,
-    "topic": "The Future of an Illusion: Faith, Wish-Fulfillment, and the Search for Fatherly Protection",
-    "dialogue_hash": "cd133abac44cbe5d64c2b949c97202383b42843382508b2e1f9a0efca2e8c7ad",
-    "date": "2026-11-03T20:44:57.194952",
-    "duration_sec": 1049.54,
-    "duration_min": 17.49,
-    "video_file": "freudian_ep12_20261103_202348.mp4",
-    "thumbnail_file": "thumb_ep12_20261103_202348.jpg",
-    "metadata_file": "metadata_ep12_20261103_202348.json",
-    "channel": "THE FREUDIAN DEPTHS",
-    "handle": "@TheFreudianDepths"
-  },
-  {
-    "episode": 13,
-    "topic": "The Architecture of the Unconscious: Id, Ego, and Superego",
-    "dialogue_hash": "845beb3556af647e98b7eb59f921f4c4b5e7d4c77438fce68544236ac292e10e",
-    "date": "2026-11-04T21:20:32.293627",
-    "duration_sec": 1090.93,
-    "duration_min": 18.18,
-    "video_file": "freudian_ep13_20261104_205936.mp4",
-    "thumbnail_file": "thumb_ep13_20261104_205936.jpg",
-    "metadata_file": "metadata_ep13_20261104_205936.json",
     "channel": "THE FREUDIAN DEPTHS",
     "handle": "@TheFreudianDepths"
   },
