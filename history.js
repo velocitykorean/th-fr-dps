@@ -165,6 +165,22 @@ const PODCAST_HISTORY = [
     "channel": "THE FREUDIAN DEPTHS",
     "handle": "@TheFreudianDepths",
     "youtube_url": "https://youtu.be/jrsf5qHyNfY"
+  },
+  {
+    "episode": 14,
+    "topic": "Freud on Uncanny Feelings: When the Familiar Turns Hostile",
+    "dialogue_hash": "dddb254c22dd7f928589da1e181fe5cc0dead8b849fb9dcad6a5835b651573e9",
+    "date": "2026-12-01T04:41:27.521943",
+    "duration_sec": 545.8,
+    "duration_min": 9.1,
+    "video_file": "freudian_ep14_20261201_042436.mp4",
+    "thumbnail_file": "thumb_ep14_20261201_042436.jpg",
+    "metadata_file": "metadata_ep14_20261201_042436.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/ODsxHsiChao"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
