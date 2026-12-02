@@ -181,6 +181,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/ODsxHsiChao"
+  },
+  {
+    "episode": 15,
+    "topic": "Freud’s Anxiety: Signal, Not Sensation, for Safety",
+    "dialogue_hash": "c9f2a6ba794b1314b82494ebbee9e317b37c8c1a9ccbf27749b08804268facca",
+    "date": "2026-12-02T12:31:41.659537",
+    "duration_sec": 497.8,
+    "duration_min": 8.3,
+    "video_file": "freudian_ep15_20261202_121524.mp4",
+    "thumbnail_file": "thumb_ep15_20261202_121524.jpg",
+    "metadata_file": "metadata_ep15_20261202_121524.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/8MIgAJCXDJo"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
