@@ -196,5 +196,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/8MIgAJCXDJo"
+  },
+  {
+    "episode": 16,
+    "topic": "Freud on Fetishism: When Desire Clings to Substitutes",
+    "dialogue_hash": "1b29a577f7eae538bbf932a6c3b9792a097742c45c66929304b4130cc4fb8581",
+    "date": "2026-12-03T16:38:26.018248",
+    "duration_sec": 563.09,
+    "duration_min": 9.38,
+    "video_file": "freudian_ep16_20261203_161508.mp4",
+    "thumbnail_file": "thumb_ep16_20261203_161508.jpg",
+    "metadata_file": "metadata_ep16_20261203_161508.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/SQVKjeNXY58"
   }
 ]
