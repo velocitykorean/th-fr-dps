@@ -212,5 +212,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/SQVKjeNXY58"
+  },
+  {
+    "episode": 17,
+    "topic": "Freud on Humor: Laughter as Unconscious Defense",
+    "dialogue_hash": "4bbe112357e38f8928460d1e2fa9249fd26d8344e526ea62db71e1372e78bb29",
+    "date": "2026-12-04T22:00:23.253070",
+    "duration_sec": 506.07,
+    "duration_min": 8.43,
+    "video_file": "freudian_ep17_20261204_214709.mp4",
+    "thumbnail_file": "thumb_ep17_20261204_214709.jpg",
+    "metadata_file": "metadata_ep17_20261204_214709.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/awcflPW4ayg"
   }
 ]
