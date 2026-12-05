@@ -228,5 +228,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/awcflPW4ayg"
+  },
+  {
+    "episode": 18,
+    "topic": "Freud on the Unconscious Motives of Money Fetishism",
+    "dialogue_hash": "b89dda82ed9d185da16df7f2f397a56c295a38499c6aa41d2f8c2b45f25be74d",
+    "date": "2026-12-05T21:54:48.643468",
+    "duration_sec": 530.25,
+    "duration_min": 8.84,
+    "video_file": "freudian_ep18_20261205_214119.mp4",
+    "thumbnail_file": "thumb_ep18_20261205_214119.jpg",
+    "metadata_file": "metadata_ep18_20261205_214119.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/In4ddM5B1uE"
   }
 ]
