@@ -245,6 +245,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/In4ddM5B1uE"
+  },
+  {
+    "episode": 19,
+    "topic": "Freud’s Concept of Unconscious Belief in Suggestion",
+    "dialogue_hash": "7037a14887d4704811858f4a886393df36e82aac87f00d98ad651446f6590113",
+    "date": "2026-12-06T21:50:16.885954",
+    "duration_sec": 510.67,
+    "duration_min": 8.51,
+    "video_file": "freudian_ep19_20261206_213621.mp4",
+    "thumbnail_file": "thumb_ep19_20261206_213621.jpg",
+    "metadata_file": "metadata_ep19_20261206_213621.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/ypL9-DEYpKw"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
