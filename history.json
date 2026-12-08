@@ -260,5 +260,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/ypL9-DEYpKw"
+  },
+  {
+    "episode": 20,
+    "topic": "Freud on the Unconscious Fear of Betrayal",
+    "dialogue_hash": "f398b49276684ccda290b1e908b6dad7cec44fafc9934ce34cb4173ded551bb6",
+    "date": "2026-12-08T03:33:36.449693",
+    "duration_sec": 523.8,
+    "duration_min": 8.73,
+    "video_file": "freudian_ep20_20261208_031910.mp4",
+    "thumbnail_file": "thumb_ep20_20261208_031910.jpg",
+    "metadata_file": "metadata_ep20_20261208_031910.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/W-t6U0aFha0"
   }
 ]
