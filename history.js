@@ -277,6 +277,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/W-t6U0aFha0"
+  },
+  {
+    "episode": 21,
+    "topic": "Freud on Repetition Compulsion: why trauma returns",
+    "dialogue_hash": "cdf7853830c0820433aed4529d2e09283cdffa6de633b9c8e6375d44386791d0",
+    "date": "2026-12-09T00:46:52.661486",
+    "duration_sec": 510.37,
+    "duration_min": 8.51,
+    "video_file": "freudian_ep21_20261209_003036.mp4",
+    "thumbnail_file": "thumb_ep21_20261209_003036.jpg",
+    "metadata_file": "metadata_ep21_20261209_003036.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/YY43k8vkUWE"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
