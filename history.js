@@ -293,6 +293,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/YY43k8vkUWE"
+  },
+  {
+    "episode": 22,
+    "topic": "Freud on Repression vs. Suppression: Moral Self-Deception",
+    "dialogue_hash": "f55e4ff9d6e320db116e6978bd1172b65b129ba1e0594c559224095f25923efe",
+    "date": "2026-12-10T05:10:37.881944",
+    "duration_sec": 535.04,
+    "duration_min": 8.92,
+    "video_file": "freudian_ep22_20261210_045159.mp4",
+    "thumbnail_file": "thumb_ep22_20261210_045159.jpg",
+    "metadata_file": "metadata_ep22_20261210_045159.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/ED8mPbHR8d4"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
