@@ -309,6 +309,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/ED8mPbHR8d4"
+  },
+  {
+    "episode": 23,
+    "topic": "Freud and the Unconscious Mechanics of Moral Indignation",
+    "dialogue_hash": "9f07b1a3cee841dc46170dfa15820db9029358240ed4884304c78aef217002bb",
+    "date": "2026-12-11T07:16:41.161016",
+    "duration_sec": 513.87,
+    "duration_min": 8.56,
+    "video_file": "freudian_ep23_20261211_065557.mp4",
+    "thumbnail_file": "thumb_ep23_20261211_065557.jpg",
+    "metadata_file": "metadata_ep23_20261211_065557.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/KwIhd-iH-rc"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
