@@ -325,6 +325,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/KwIhd-iH-rc"
+  },
+  {
+    "episode": 24,
+    "topic": "Freud on Unconscious Guilt after Moral Injury",
+    "dialogue_hash": "dbbc610400ae4a98430f752ef5df146bdc12e1217a5413e4c6db4bc1f2d8283a",
+    "date": "2026-12-12T07:17:59.623797",
+    "duration_sec": 519.44,
+    "duration_min": 8.66,
+    "video_file": "freudian_ep24_20261212_065357.mp4",
+    "thumbnail_file": "thumb_ep24_20261212_065357.jpg",
+    "metadata_file": "metadata_ep24_20261212_065357.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/QM88fSvQ3eM"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
