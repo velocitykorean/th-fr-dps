@@ -341,6 +341,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/QM88fSvQ3eM"
+  },
+  {
+    "episode": 25,
+    "topic": "Freud on Anxiety of Castration: Fear, Desire, and Limits",
+    "dialogue_hash": "fd4f9d6b4659dc09ad8b31d0aba7f1bd11bac670bdf1c1be6b405ffa6da30603",
+    "date": "2026-12-13T05:53:18.073568",
+    "duration_sec": 532.16,
+    "duration_min": 8.87,
+    "video_file": "freudian_ep25_20261213_052847.mp4",
+    "thumbnail_file": "thumb_ep25_20261213_052847.jpg",
+    "metadata_file": "metadata_ep25_20261213_052847.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/TVOr2_Ei828"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
