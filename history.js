@@ -357,6 +357,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/TVOr2_Ei828"
+  },
+  {
+    "episode": 26,
+    "topic": "Freud’s Screen Memories: How the Past Disguises Itself",
+    "dialogue_hash": "10c316b6255f7e135b2db37413bcf5e69990bc95cfd1a7ca43b209c071165cb9",
+    "date": "2026-12-14T05:06:17.631999",
+    "duration_sec": 529.45,
+    "duration_min": 8.82,
+    "video_file": "freudian_ep26_20261214_044747.mp4",
+    "thumbnail_file": "thumb_ep26_20261214_044747.jpg",
+    "metadata_file": "metadata_ep26_20261214_044747.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/gozx3Tg0fgo"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
