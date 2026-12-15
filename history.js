@@ -373,6 +373,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/gozx3Tg0fgo"
+  },
+  {
+    "episode": 27,
+    "topic": "Freud on Dreams as Wish-Defense, Not Wish-Fulfillment",
+    "dialogue_hash": "9265a7797ea1c788b8d2be231bfc27b532ca0393a60a1356660c76bc3bc8e433",
+    "date": "2026-12-15T11:27:45.290315",
+    "duration_sec": 512.97,
+    "duration_min": 8.55,
+    "video_file": "freudian_ep27_20261215_110715.mp4",
+    "thumbnail_file": "thumb_ep27_20261215_110715.jpg",
+    "metadata_file": "metadata_ep27_20261215_110715.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/c21-ihzfRpc"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
