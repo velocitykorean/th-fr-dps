@@ -389,6 +389,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/c21-ihzfRpc"
+  },
+  {
+    "episode": 28,
+    "topic": "Freud on the Unconscious Causes of Stammering",
+    "dialogue_hash": "d54e12bebb831450a26dfe8c535a50ae031d75c423ee827cf3ee1031f82ee409",
+    "date": "2026-12-16T07:18:29.404426",
+    "duration_sec": 546.97,
+    "duration_min": 9.12,
+    "video_file": "freudian_ep28_20261216_065308.mp4",
+    "thumbnail_file": "thumb_ep28_20261216_065308.jpg",
+    "metadata_file": "metadata_ep28_20261216_065308.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/c_vuZ7h4YvQ"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
