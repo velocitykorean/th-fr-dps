@@ -404,5 +404,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/c_vuZ7h4YvQ"
+  },
+  {
+    "episode": 29,
+    "topic": "Freud on the Unconscious Sources of Moral Hypocrisy",
+    "dialogue_hash": "7f796e86a36621b8ecd3a998b8e821968c16e98dbdcadf0ccac5c2d843979127",
+    "date": "2026-12-16T22:13:36.319388",
+    "duration_sec": 510.06,
+    "duration_min": 8.5,
+    "video_file": "freudian_ep29_20261216_220014.mp4",
+    "thumbnail_file": "thumb_ep29_20261216_220014.jpg",
+    "metadata_file": "metadata_ep29_20261216_220014.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/ZIIXNAuB7_E"
   }
 ]
