@@ -421,6 +421,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/ZIIXNAuB7_E"
+  },
+  {
+    "episode": 30,
+    "topic": "Freud on The Unconscious Mind of Sleep Paralysis",
+    "dialogue_hash": "d691302fb9887c23ad758f304fb6b85c0594e33aeb6a0cf8b9b19679a561aa2d",
+    "date": "2026-12-17T19:09:57.287265",
+    "duration_sec": 550.03,
+    "duration_min": 9.17,
+    "video_file": "freudian_ep30_20261217_184753.mp4",
+    "thumbnail_file": "thumb_ep30_20261217_184753.jpg",
+    "metadata_file": "metadata_ep30_20261217_184753.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/a06WUexqf3g"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
