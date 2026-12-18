@@ -436,5 +436,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/a06WUexqf3g"
+  },
+  {
+    "episode": 31,
+    "topic": "Freud on the Unconscious Motive for Moral Masquerade",
+    "dialogue_hash": "2eda9616bbc3bfabebd66fece7936978b4c51aba1d35f66ba1c6be4fb041c691",
+    "date": "2026-12-18T18:48:12.344762",
+    "duration_sec": 508.26,
+    "duration_min": 8.47,
+    "video_file": "freudian_ep31_20261218_183441.mp4",
+    "thumbnail_file": "thumb_ep31_20261218_183441.jpg",
+    "metadata_file": "metadata_ep31_20261218_183441.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/tj7oP2Gl0mo"
   }
 ]
