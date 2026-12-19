@@ -452,5 +452,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/tj7oP2Gl0mo"
+  },
+  {
+    "episode": 32,
+    "topic": "Freud on the Unconscious Meaning of Losing One’s Keys",
+    "dialogue_hash": "60f2db88bf4ae77d80c7462675f33570b09419bd1e47c204905b4c946880bfce",
+    "date": "2026-12-19T18:16:31.656382",
+    "duration_sec": 485.03,
+    "duration_min": 8.08,
+    "video_file": "freudian_ep32_20261219_180118.mp4",
+    "thumbnail_file": "thumb_ep32_20261219_180118.jpg",
+    "metadata_file": "metadata_ep32_20261219_180118.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/nFrbkPGkCFU"
   }
 ]
