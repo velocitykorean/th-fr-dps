@@ -469,6 +469,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/nFrbkPGkCFU"
+  },
+  {
+    "episode": 33,
+    "topic": "Freud on the Unconscious Psychology of Moral Injury",
+    "dialogue_hash": "dd9a75b14a5ef60bb944f954ea24dee69b468aa615c083232abe390c26f3d039",
+    "date": "2026-12-20T18:26:26.402887",
+    "duration_sec": 552.7,
+    "duration_min": 9.21,
+    "video_file": "freudian_ep33_20261220_180718.mp4",
+    "thumbnail_file": "thumb_ep33_20261220_180718.jpg",
+    "metadata_file": "metadata_ep33_20261220_180718.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/k5MMs_eyYb0"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
