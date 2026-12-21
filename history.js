@@ -485,6 +485,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/k5MMs_eyYb0"
+  },
+  {
+    "episode": 34,
+    "topic": "Freud on the Unconscious Roots of Idiosyncratic Superstition",
+    "dialogue_hash": "948ac9951341f5ce41a5b743758baa2d5e73b9d1ffa6b572c751e4860c09edf9",
+    "date": "2026-12-21T22:13:42.522219",
+    "duration_sec": 507.03,
+    "duration_min": 8.45,
+    "video_file": "freudian_ep34_20261221_215608.mp4",
+    "thumbnail_file": "thumb_ep34_20261221_215608.jpg",
+    "metadata_file": "metadata_ep34_20261221_215608.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/DFrmc7ByMlA"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
