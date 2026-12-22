@@ -500,5 +500,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/DFrmc7ByMlA"
+  },
+  {
+    "episode": 35,
+    "topic": "Freud on the Unconscious Meaning of Slowness and Procrastination",
+    "dialogue_hash": "4620966455e59ee2559444f2a05e6ad138699e25c354b5cc61a4369db06dc3c4",
+    "date": "2026-12-22T20:25:45.236394",
+    "duration_sec": 535.07,
+    "duration_min": 8.92,
+    "video_file": "freudian_ep35_20261222_200841.mp4",
+    "thumbnail_file": "thumb_ep35_20261222_200841.jpg",
+    "metadata_file": "metadata_ep35_20261222_200841.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/lxggzqYvz2U"
   }
 ]
