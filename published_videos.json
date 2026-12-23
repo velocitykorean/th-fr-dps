@@ -516,5 +516,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/lxggzqYvz2U"
+  },
+  {
+    "episode": 36,
+    "topic": "Freud on the Unconscious Meaning of Random Alibi",
+    "dialogue_hash": "dc87b36592f8a748d02c44bddbb66a040a25b2573ea8927fcdfb13f9d1c5ba73",
+    "date": "2026-12-23T20:09:32.997672",
+    "duration_sec": 501.78,
+    "duration_min": 8.36,
+    "video_file": "freudian_ep36_20261223_194605.mp4",
+    "thumbnail_file": "thumb_ep36_20261223_194605.jpg",
+    "metadata_file": "metadata_ep36_20261223_194605.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/EABZpSeiqmE"
   }
 ]
