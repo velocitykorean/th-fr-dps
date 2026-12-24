@@ -533,6 +533,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/EABZpSeiqmE"
+  },
+  {
+    "episode": 37,
+    "topic": "Freud on the uncanny mechanics of misrecognition",
+    "dialogue_hash": "1ba6e71910c0407517ef28bf722e520efb7bf66edf564074cda42693fe387952",
+    "date": "2026-12-24T19:58:41.093809",
+    "duration_sec": 513.31,
+    "duration_min": 8.56,
+    "video_file": "freudian_ep37_20261224_194515.mp4",
+    "thumbnail_file": "thumb_ep37_20261224_194515.jpg",
+    "metadata_file": "metadata_ep37_20261224_194515.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/G3BLqro654o"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
