@@ -548,5 +548,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/G3BLqro654o"
+  },
+  {
+    "episode": 38,
+    "topic": "Freud on the Unconscious Meaning of Symptoms as Compromise",
+    "dialogue_hash": "3fe85c1f45df889b22f89cd383732cc695b8312ec1e7e324ceef0e98c7911bd8",
+    "date": "2026-12-25T19:56:29.958488",
+    "duration_sec": 537.0,
+    "duration_min": 8.95,
+    "video_file": "freudian_ep38_20261225_193136.mp4",
+    "thumbnail_file": "thumb_ep38_20261225_193136.jpg",
+    "metadata_file": "metadata_ep38_20261225_193136.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/Ijj3p51Zl6I"
   }
 ]
