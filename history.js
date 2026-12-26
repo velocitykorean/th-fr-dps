@@ -565,6 +565,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/Ijj3p51Zl6I"
+  },
+  {
+    "episode": 39,
+    "topic": "Freud on Unconscious Detours in Scientific Discovery",
+    "dialogue_hash": "eb9dbd39b1060abb72d302ce5b6116c66671adba648eec902271a22f3ba1dab2",
+    "date": "2026-12-26T19:01:12.147609",
+    "duration_sec": 541.99,
+    "duration_min": 9.03,
+    "video_file": "freudian_ep39_20261226_183613.mp4",
+    "thumbnail_file": "thumb_ep39_20261226_183613.jpg",
+    "metadata_file": "metadata_ep39_20261226_183613.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/piJZTuWyJ7Y"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
