@@ -580,5 +580,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/piJZTuWyJ7Y"
+  },
+  {
+    "episode": 40,
+    "topic": "Freud on Repressed Anger and the Logic of Complaints",
+    "dialogue_hash": "06edefda71ab746995075a6d1a329aae6d5478e5b3586aa3fa3975ab56b7b017",
+    "date": "2026-12-27T19:03:24.830683",
+    "duration_sec": 560.46,
+    "duration_min": 9.34,
+    "video_file": "freudian_ep40_20261227_184108.mp4",
+    "thumbnail_file": "thumb_ep40_20261227_184108.jpg",
+    "metadata_file": "metadata_ep40_20261227_184108.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/bZRU9RhVJ4o"
   }
 ]
