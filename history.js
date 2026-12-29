@@ -613,6 +613,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/kEaUV2Se7sY"
+  },
+  {
+    "episode": 42,
+    "topic": "Freud on the Unconscious Meaning of Repeating Numbers",
+    "dialogue_hash": "67593b12ac8689478a60518a0a1e07c09a74eb1e650fe7c4a5fceef6b3af0f09",
+    "date": "2026-12-29T21:26:22.733501",
+    "duration_sec": 523.47,
+    "duration_min": 8.72,
+    "video_file": "freudian_ep42_20261229_210212.mp4",
+    "thumbnail_file": "thumb_ep42_20261229_210212.jpg",
+    "metadata_file": "metadata_ep42_20261229_210212.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/O-AK43dUP1c"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
