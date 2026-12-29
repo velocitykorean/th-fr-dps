@@ -596,5 +596,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/bZRU9RhVJ4o"
+  },
+  {
+    "episode": 41,
+    "topic": "Freud on the Unconscious Motive of “Not Me” Memories",
+    "dialogue_hash": "5a47f3ca44ebabead1b6c35ba8ed4c8e4f28155ea7ef2ed3b8f744aadda07f19",
+    "date": "2026-12-29T00:03:31.754406",
+    "duration_sec": 519.16,
+    "duration_min": 8.65,
+    "video_file": "freudian_ep41_20261228_233712.mp4",
+    "thumbnail_file": "thumb_ep41_20261228_233712.jpg",
+    "metadata_file": "metadata_ep41_20261228_233712.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/kEaUV2Se7sY"
   }
 ]
