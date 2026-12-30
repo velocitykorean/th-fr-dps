@@ -629,6 +629,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/O-AK43dUP1c"
+  },
+  {
+    "episode": 43,
+    "topic": "Freud on the Unconscious Psychology of Bureaucratic Obedience",
+    "dialogue_hash": "c9e82c3a69286f86af8e21198220428745cef520d0383872dff587bcee3e7d6c",
+    "date": "2026-12-30T21:41:32.853435",
+    "duration_sec": 543.62,
+    "duration_min": 9.06,
+    "video_file": "freudian_ep43_20261230_211959.mp4",
+    "thumbnail_file": "thumb_ep43_20261230_211959.jpg",
+    "metadata_file": "metadata_ep43_20261230_211959.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/cozJ43Opxzo"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
