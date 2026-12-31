@@ -645,6 +645,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/cozJ43Opxzo"
+  },
+  {
+    "episode": 44,
+    "topic": "Freud on the Unconscious Logic of Choosing the Wrong Partner",
+    "dialogue_hash": "157c5a106a4645504b6c5d849df34e2b555977100ac01450b5ccb56a782d10c4",
+    "date": "2026-12-31T21:04:28.869784",
+    "duration_sec": 554.71,
+    "duration_min": 9.25,
+    "video_file": "freudian_ep44_20261231_204650.mp4",
+    "thumbnail_file": "thumb_ep44_20261231_204650.jpg",
+    "metadata_file": "metadata_ep44_20261231_204650.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/omIaMAcQBAE"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
