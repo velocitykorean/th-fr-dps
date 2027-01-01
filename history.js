@@ -661,6 +661,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/omIaMAcQBAE"
+  },
+  {
+    "episode": 45,
+    "topic": "Freud on the unconscious psychology of eyewitness testimony distortions",
+    "dialogue_hash": "a211ae558310ec1afab1322a63b56ad82bf637bdb391c3face4a02d5b3266530",
+    "date": "2027-01-01T21:33:50.919431",
+    "duration_sec": 532.08,
+    "duration_min": 8.87,
+    "video_file": "freudian_ep45_20270101_210735.mp4",
+    "thumbnail_file": "thumb_ep45_20270101_210735.jpg",
+    "metadata_file": "metadata_ep45_20270101_210735.json",
+    "channel": "THE FREUDIAN DEPTHS",
+    "handle": "@TheFreudianDepths",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/N9G-u16Gx9E"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
